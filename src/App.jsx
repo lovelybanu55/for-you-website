@@ -21,7 +21,7 @@ import {
 // ============================================================================
 // CONFIGURATION — Change your 4-digit passcode right here!
 // ============================================================================
-const CORRECT_PIN = '1234';
+const CORRECT_PIN = '1243';
 
 // ============================================================================
 // DEFAULT SEED DATA (used on first visit before localStorage is populated)
@@ -753,7 +753,7 @@ export default function App() {
               </button>
               {showHint && (
                 <p className="mt-2 text-xs text-pink-100/85 bg-pink-500/15 border border-pink-400/25 px-3 py-1.5 rounded-full">
-                  Default PIN: <span className="font-semibold tracking-widest text-pink-300">1234</span>
+                  Default PIN: <span className="font-semibold tracking-widest text-pink-300">1243</span>
                 </p>
               )}
             </div>
